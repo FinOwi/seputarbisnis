@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-11-16</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://seputarbisnis.my.id/tentang.html</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://seputarbisnis.my.id/pasar/ihsg-menguat-tiga-hari-beruntun-22-oktober-2026.html</loc><lastmod>2026-10-22</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-10-22T20:15:00+07:00</news:publication_date><news:title>IHSG Menguat Tiga Hari Beruntun, Ditutup di Level 5.387,90</news:title></news:news></url>
@@ -93,4 +93,12 @@
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-11-26T08:00:00+07:00</news:publication_date><news:title>BULOG Sumut Serap Gabah 73.052 Ton, 105% Target — Stok Beras Diamankan Jelang Nataru</news:title></news:news></url>
   <url><loc>https://seputarbisnis.my.id/teknologi/telkom-brin-garap-ai-satelit-komputasi-kuantum-kedaulatan-digital-26-november-2026.html</loc><lastmod>2026-11-26</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-11-26T08:15:00+07:00</news:publication_date><news:title>Telkom dan BRIN Garap AI, Satelit, dan Komputasi Kuantum demi Kedaulatan Digital</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/ihsg-melesat-184-persen-ke-533846-rupiah-menguat-tarif-as-membayangi-30-november-2026.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-11-30T07:30:00+07:00</news:publication_date><news:title>IHSG Melesat 1,84% ke 5.338,46, Rupiah Menguat — Tarif AS 18% Membayangi</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/kur-tembus-rp295-triliun-45-juta-debitur-jateng-rp52-triliun-30-november-2026.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-11-30T07:45:00+07:00</news:publication_date><news:title>KUR Tembus Rp295 Triliun ke 4,5 Juta Debitur, Jateng Serap Rp52 Triliun</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/bulog-medan-salurkan-11-juta-liter-minyakita-jelang-nataru-30-november-2026.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-11-30T08:00:00+07:00</news:publication_date><news:title>Bulog Medan Salurkan 11 Juta Liter Minyakita, Stok 395 Ribu Liter Diamankan Jelang Nataru</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/aftech-luncurkan-chatpindar-ai-gratis-cek-pinjol-ilegal-30-november-2026.html</loc><lastmod>2026-11-30</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-11-30T08:15:00+07:00</news:publication_date><news:title>AFTECH Luncurkan Chatpindar, Asisten AI Gratis untuk Cek Legalitas Pinjol</news:title></news:news></url>
 </urlset>
