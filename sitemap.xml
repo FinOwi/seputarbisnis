@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-12-17</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://seputarbisnis.my.id/tentang.html</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://seputarbisnis.my.id/pasar/ihsg-menguat-tiga-hari-beruntun-22-oktober-2026.html</loc><lastmod>2026-10-22</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-10-22T20:15:00+07:00</news:publication_date><news:title>IHSG Menguat Tiga Hari Beruntun, Ditutup di Level 5.387,90</news:title></news:news></url>
@@ -131,12 +131,20 @@
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-14T08:00:00+07:00</news:publication_date><news:title>Pemko Medan Gelontorkan Subsidi Rp847 Juta, Pasar Murah Digelar di 53 Titik Jelang Nataru</news:title></news:news></url>
   <url><loc>https://seputarbisnis.my.id/teknologi/pendanaan-startup-mulai-pulih-ai-fintech-bidik-modal-2027-14-desember-2026.html</loc><lastmod>2026-12-14</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-14T08:15:00+07:00</news:publication_date><news:title>Pendanaan Startup Mulai Pulih, AI dan Fintech Dibidik Investor pada 2027</news:title></news:news></url>
-  <url><loc>https://seputarbisnis.my.id/pasar/bi-rate-naik-625-persen-ihsg-turun-087-persen-ke-507601-17-desember-2026.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority>
+  <url><loc>https://seputarbisnis.my.id/pasar/bi-rate-naik-625-persen-ihsg-turun-087-persen-ke-507601-17-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-17T07:30:00+07:00</news:publication_date><news:title>BI Rate Naik ke 6,25%, IHSG Turun 0,87% ke 5.076,01 — Rupiah Menguat Tipis</news:title></news:news></url>
-  <url><loc>https://seputarbisnis.my.id/umkm/banpres-kur-bunga-0-persen-6350-umkm-pascabencana-17-desember-2026.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority>
+  <url><loc>https://seputarbisnis.my.id/umkm/banpres-kur-bunga-0-persen-6350-umkm-pascabencana-17-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-17T07:45:00+07:00</news:publication_date><news:title>Banpres dan KUR Bunga 0% Disalurkan ke 6.350 UMKM Pascabencana di Sumatera</news:title></news:news></url>
-  <url><loc>https://seputarbisnis.my.id/lokal/cabai-merah-deli-serdang-tembus-rp80-ribu-intervensi-rp65-ribu-17-desember-2026.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority>
+  <url><loc>https://seputarbisnis.my.id/lokal/cabai-merah-deli-serdang-tembus-rp80-ribu-intervensi-rp65-ribu-17-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-17T08:00:00+07:00</news:publication_date><news:title>Cabai Merah di Deli Serdang Tembus Rp80 Ribu, Pemkab Intervensi Jadi Rp65 Ribu Jelang Nataru</news:title></news:news></url>
-  <url><loc>https://seputarbisnis.my.id/teknologi/transaksi-qris-tumbuh-6973-persen-pengguna-7327-juta-17-desember-2026.html</loc><lastmod>2026-12-17</lastmod><priority>0.9</priority>
+  <url><loc>https://seputarbisnis.my.id/teknologi/transaksi-qris-tumbuh-6973-persen-pengguna-7327-juta-17-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-17T08:15:00+07:00</news:publication_date><news:title>Transaksi QRIS Tumbuh 69,73%, Pengguna Tembus 73,27 Juta dan Merchant 53,47 Juta</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/ihsg-rebound-257-persen-ke-519150-saham-bank-besar-21-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-21T07:30:00+07:00</news:publication_date><news:title>IHSG Rebound 2,57% ke 5.191,50, Saham Bank Besar Jadi Mesin Penguatan</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/harga-bbm-lpg-listrik-ditahan-sampai-31-desember-2026-21-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-21T07:45:00+07:00</news:publication_date><news:title>Harga BBM, LPG, dan Listrik Ditahan sampai 31 Desember, Warung Dapat Kepastian Biaya Nataru</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/sidak-pusat-pasar-medan-ayam-rp32-34-ribu-cabai-merah-rp70-ribu-21-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-21T08:00:00+07:00</news:publication_date><news:title>Sidak Pusat Pasar Medan: Ayam Naik ke Rp32–34 Ribu, Cabai Merah Rp70 Ribu Jelang Nataru</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/otp-tak-cukup-komdigi-didesak-wajibkan-tte-transaksi-berisiko-tinggi-21-desember-2026.html</loc><lastmod>2026-12-21</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-21T08:15:00+07:00</news:publication_date><news:title>OTP Dinilai Tak Cukup, Komdigi Didesak Wajibkan Tanda Tangan Elektronik untuk Transaksi Berisiko Tinggi</news:title></news:news></url>
 </urlset>
