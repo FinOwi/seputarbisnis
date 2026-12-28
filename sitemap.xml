@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://seputarbisnis.my.id/tentang.html</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://seputarbisnis.my.id/pasar/ihsg-menguat-tiga-hari-beruntun-22-oktober-2026.html</loc><lastmod>2026-10-22</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-10-22T20:15:00+07:00</news:publication_date><news:title>IHSG Menguat Tiga Hari Beruntun, Ditutup di Level 5.387,90</news:title></news:news></url>
@@ -155,4 +155,12 @@
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-24T08:00:00+07:00</news:publication_date><news:title>PSO BRT Mebidang Rp234 Miliar Disepakati, 30 Bus Mulai Beroperasi 25 Desember</news:title></news:news></url>
   <url><loc>https://seputarbisnis.my.id/teknologi/adakami-bca-digital-loan-channeling-rp250-miliar-24-desember-2026.html</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-24T08:15:00+07:00</news:publication_date><news:title>AdaKami Gandeng BCA Digital, Siapkan Pendanaan Kredit hingga Rp250 Miliar</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/ihsg-pekan-terakhir-2026-diprediksi-tutup-5200-5350-net-sell-asing-rp133-triliun-28-desember-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-28T07:30:00+07:00</news:publication_date><news:title>Babak Terakhir IHSG 2026: Diprediksi Tutup di Kisaran 5.200–5.350, Asing Net Sell Rp133 Triliun</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/harga-sembako-26-desember-cabai-rawit-turun-1617-persen-beras-telur-melandai-28-desember-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-28T07:45:00+07:00</news:publication_date><news:title>Harga Sembako 26 Desember: Cabai Rawit Turun 16,17%, Beras dan Telur Ikut Melandai</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/cabai-merah-medan-tembus-rp140-ribu-per-kg-pasokan-seret-libur-natal-28-desember-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-28T08:00:00+07:00</news:publication_date><news:title>Cabai Merah di Medan Tembus Rp140 Ribu per Kg, Pasokan Seret Selama Libur Natal</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/tenggat-pp-tunas-31-desember-platform-digital-wajib-nilai-risiko-anak-28-desember-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-28T08:15:00+07:00</news:publication_date><news:title>Tenggat PP TUNAS 31 Desember: Platform Digital Wajib Nilai Risiko bagi Anak</news:title></news:news></url>
 </urlset>
