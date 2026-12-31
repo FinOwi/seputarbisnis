@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-12-28</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
+  <url><loc>https://seputarbisnis.my.id/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://seputarbisnis.my.id/indeks.html</loc><lastmod>2026-12-31</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://seputarbisnis.my.id/tentang.html</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://seputarbisnis.my.id/pasar/ihsg-menguat-tiga-hari-beruntun-22-oktober-2026.html</loc><lastmod>2026-10-22</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-10-22T20:15:00+07:00</news:publication_date><news:title>IHSG Menguat Tiga Hari Beruntun, Ditutup di Level 5.387,90</news:title></news:news></url>
@@ -163,4 +163,12 @@
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-28T08:00:00+07:00</news:publication_date><news:title>Cabai Merah di Medan Tembus Rp140 Ribu per Kg, Pasokan Seret Selama Libur Natal</news:title></news:news></url>
   <url><loc>https://seputarbisnis.my.id/teknologi/tenggat-pp-tunas-31-desember-platform-digital-wajib-nilai-risiko-anak-28-desember-2026.html</loc><lastmod>2026-12-28</lastmod><priority>0.9</priority>
     <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-28T08:15:00+07:00</news:publication_date><news:title>Tenggat PP TUNAS 31 Desember: Platform Digital Wajib Nilai Risiko bagi Anak</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/pasar/ihsg-tutup-2026-menguat-060-persen-ke-515149-rupiah-rp18489-31-desember-2026.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-31T07:30:00+07:00</news:publication_date><news:title>IHSG Tutup Tahun 2026 Menguat 0,60% ke 5.151,49, Rupiah Melemah ke Rp18.489</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/umkm/kpr-kelas-menengah-bunga-6-persen-50000-debitur-umkm-bisa-ikut-31-desember-2026.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-31T07:45:00+07:00</news:publication_date><news:title>KPR Kelas Menengah Bunga 6% Sasar 50.000 Debitur, Pelaku UMKM Bisa Ikut</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/lokal/pad-sumut-rp61-triliun-per-30-desember-naik-rp400-miliar-31-desember-2026.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-31T08:00:00+07:00</news:publication_date><news:title>PAD Sumut Capai Rp6,1 Triliun per 30 Desember, Naik Rp400 Miliar dari Tahun Lalu</news:title></news:news></url>
+  <url><loc>https://seputarbisnis.my.id/teknologi/living-lab-ventures-investasi-fintech-jepang-tradom-valas-ai-31-desember-2026.html</loc><lastmod>2026-12-31</lastmod><priority>0.9</priority>
+    <news:news><news:publication><news:name>SeputarBisnis</news:name><news:language>id</news:language></news:publication><news:publication_date>2026-12-31T08:15:00+07:00</news:publication_date><news:title>Living Lab Ventures Investasi di Fintech Jepang TRADOM, Bawa Solusi Valas AI ke Asia Tenggara</news:title></news:news></url>
 </urlset>
